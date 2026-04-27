@@ -1,0 +1,132 @@
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* MENU */
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* SECTION */
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+/* PRODUK GRID */
+section div {
+    display: inline-block;
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    width: 180px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+section div:hover {
+    transform: translateY(-5px);
+}
+
+/* GAMBAR */
+img {
+    border-radius: 10px;
+}
+
+/* TOMBOL */
+button {
+    background-color: #291F06;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #291F06;
+}
+
+/* FOOTER */
+footer {
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>arabian snack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpg" alt="Logo arabian snack" width="50">
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="#">Kategori</a>
+        <a href="#">Keranjang</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <img src="banner.jpg" alt="Banner arabian snack" width="500">
+    <h1>Selamat Datang di Arabian Snack</h1>
+    <a href="produk.html">
+        <button>Lihat Produk</button>
+    </a>
+</section>
+
+<section>
+    <h2 style="text-align:center;">Produk Unggulan</h2>
+
+    <div class="produk">
+        <div class="card">
+            <img src="produk1.jpeg" alt="arabian snack" width="150">
+            <h3>kurma sukari /1kg</h3>
+            <p>Rp 60.000</p>
+            <button>Tambah ke Keranjang</button>
+        </div>
+
+        <div class="card">
+            <img src="produk2.jpg" alt="arabian snack" width="150">
+            <h3>kacang pistachio /1kg</h3>
+            <p>Rp 370.000</p>
+            <button>Tambah ke Keranjang</button>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>Kontak: Arabiansnack@gmail.com</p>
+    <p>© 2026 Arabian Snack</p>
+</footer>
+
+</body>
+</html>
